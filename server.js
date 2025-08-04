@@ -8,6 +8,7 @@ const io = new Server(server);
 
 // Store story points for each room
 const rooms = {};
+const userNames = [];
 
 io.on('connection', (socket) => {
     console.log('a user connected:', socket.id);
